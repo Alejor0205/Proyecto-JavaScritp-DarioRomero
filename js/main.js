@@ -1,284 +1,130 @@
-// PRODUCTOS
-const productos = [
-    // Abrigos
-    {
-        id: "abrigo-01",
-        titulo: "Abrigo 01",
-        imagen: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-        categoria: {
-            nombre: "Abrigos",
-            id: "abrigos"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "abrigo-02",
-        titulo: "Abrigo 02",
-        imagen: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-        categoria: {
-            nombre: "Abrigos",
-            id: "abrigos"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "abrigo-03",
-        titulo: "Abrigo 03",
-        imagen: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-        categoria: {
-            nombre: "Abrigos",
-            id: "abrigos"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "abrigo-04",
-        titulo: "Abrigo 04",
-        imagen: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-        categoria: {
-            nombre: "Abrigos",
-            id: "abrigos"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "abrigo-05",
-        titulo: "Abrigo 05",
-        imagen: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-        categoria: {
-            nombre: "Abrigos",
-            id: "abrigos"
-        },
-        precio: 1000,
-        count:1
-    },
-    // Camisetas
-    {
-        id: "camiseta-01",
-        titulo: "Camiseta 01",
-        imagen: "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
-        categoria: {
-            nombre: "Camisetas",
-            id: "camisetas"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "camiseta-02",
-        titulo: "Camiseta 02",
-        imagen: "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
-        categoria: {
-            nombre: "Camisetas",
-            id: "camisetas"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "camiseta-03",
-        titulo: "Camiseta 03",
-        imagen: "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
-        categoria: {
-            nombre: "Camisetas",
-            id: "camisetas"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "camiseta-04",
-        titulo: "Camiseta 04",
-        imagen: "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
-        categoria: {
-            nombre: "Camisetas",
-            id: "camisetas"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "camiseta-05",
-        titulo: "Camiseta 05",
-        imagen: "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
-        categoria: {
-            nombre: "Camisetas",
-            id: "camisetas"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "camiseta-06",
-        titulo: "Camiseta 06",
-        imagen: "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
-        categoria: {
-            nombre: "Camisetas",
-            id: "camisetas"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "camiseta-07",
-        titulo: "Camiseta 07",
-        imagen: "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
-        categoria: {
-            nombre: "Camisetas",
-            id: "camisetas"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "camiseta-08",
-        titulo: "Camiseta 08",
-        imagen: "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
-        categoria: {
-            nombre: "Camisetas",
-            id: "camisetas"
-        },
-        precio: 1000,
-        count:1
-    },
-    // Pantalones
-    {
-        id: "pantalon-01",
-        titulo: "Pantalón 01",
-        imagen: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-        categoria: {
-            nombre: "Pantalones",
-            id: "pantalones"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "pantalon-02",
-        titulo: "Pantalón 02",
-        imagen: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-        categoria: {
-            nombre: "Pantalones",
-            id: "pantalones"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "pantalon-03",
-        titulo: "Pantalón 03",
-        imagen: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-        categoria: {
-            nombre: "Pantalones",
-            id: "pantalones"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "pantalon-04",
-        titulo: "Pantalón 04",
-        imagen: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-        categoria: {
-            nombre: "Pantalones",
-            id: "pantalones"
-        },
-        precio: 1000,
-        count:1
-    },
-    {
-        id: "pantalon-05",
-        titulo: "Pantalón 05",
-        imagen: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-        categoria: {
-            nombre: "Pantalones",
-            id: "pantalones"
-        },
-        precio: 1000,
-        count:1
-    }
-];
+const nombresCategorias = {
+    "men's clothing": "Abrigos",
+    "women's clothing": "Camisetas",
+    "jewelery": "Joyería",
+    "electronics": "Electrónica"
+};
+
+let productos = [];
+
+fetch("https://fakestoreapi.com/products")
+    .then(response => response.json())
+    .then(data => {
+        productos = data;
+        cargarProductos(productos);
+    });
 
 const contenedorProductos = document.querySelector("#contenedor-productos");
 const botonesCategorias = document.querySelectorAll(".boton-categoria");
 const tituloPrincipal = document.querySelector("#titulo-principal");
-let botonesAgregar = document.querySelector(".producto-agregar");
+let botonesAgregar = document.querySelectorAll(".producto-agregar");
 const numerito = document.querySelector("#numerito");
 
-
-function cargarProductos(productosElegidos) {
-    
-    contenedorProductos.innerHTML = " ";
-
-    productosElegidos.forEach( producto => {
-        const div = document.createElement("div"); 
-        div.classList.add("producto");
-        div.innerHTML = `
-                    <img class="producto-imagen" src="${producto.imagen}" alt="${producto.titulo}">
-                    <div class="producto-detalles"> 
-                        <h3 class="producto-titulo">${producto.titulo}</h3>
-                        <p class="producto-precio">${producto.precio}</p>
-                        <button class="producto-agregar" id= "${producto.id}">Agregar</button>
-                    </div>
-        `;
-
-        contenedorProductos.append(div);
-    })
-}
-
-cargarProductos(productos);
+botonesCategorias.forEach(boton => boton.addEventListener("click", () => {
+    const aside = document.querySelector("aside");
+    if (aside) aside.classList.remove("aside-visible");
+}));
 
 botonesCategorias.forEach(boton => {
-    boton.addEventListener("click", (e)=> {
+    boton.addEventListener("click", (e) => {
         botonesCategorias.forEach(boton => boton.classList.remove("active"));
         e.currentTarget.classList.add("active");
 
-        if (e.currentTarget.id != "todos") {
-            const productosCategorias = productos.find( producto => producto.categoria.id === e.currentTarget.id);
-            tituloPrincipal.innerText = productosCategorias.categoria.nombre;
+        const categoriaId = e.currentTarget.id;
 
-           const productosBoton = productos.filter(producto => producto.categoria.id === e.currentTarget.id);
-           cargarProductos(productosBoton); 
+        if (categoriaId !== "todos") {
+            const productosFiltrados = productos.filter(producto => producto.category === categoriaId);
+            tituloPrincipal.innerText = nombresCategorias[categoriaId] || categoriaId;
+            cargarProductos(productosFiltrados);
         } else {
-            tituloPrincipal.innerText= "Todos los productos";
+            tituloPrincipal.innerText = "Todos los productos";
             cargarProductos(productos);
         }
-        
-    })
+    });
 });
 
-function actulizarBotonesAgregar() {
+function cargarProductos(productosElegidos) {
+    contenedorProductos.innerHTML = "";
+
+    productosElegidos.forEach(producto => {
+        const div = document.createElement("div");
+        div.classList.add("producto");
+        div.innerHTML = `
+            <div class="contenedor-de-imagen"> 
+                <img class="producto-imagen" src="${producto.image}" alt="${producto.title}">
+            </div>
+            <div class="producto-detalles">
+                <h3 class="producto-titulo">${producto.title}</h3>
+                <div class="linea-precio-ranking">
+                    <p class="producto-precio">$${producto.price}</p>
+                    <p class="producto-rating"> Ranking: ${producto.rating.rate}</p>
+                </div>
+                <button class="producto-agregar" id="${producto.id}">Agregar</button>
+            </div>
+        `;
+        contenedorProductos.append(div);
+    });
+
+    actualizarBotonesAgregar();
+}
+
+function actualizarBotonesAgregar() {
     botonesAgregar = document.querySelectorAll(".producto-agregar");
 
     botonesAgregar.forEach(boton => {
-        boton.addEventListener("click",agregarAlCarrito);
+        boton.addEventListener("click", agregarAlCarrito);
     });
 }
 
-const productosEnCarrito = [];
+let productosEnCarrito;
+
+let productosEnCarritoLS = localStorage.getItem("productos-en-carrito");
+
+if (productosEnCarritoLS) {
+    productosEnCarrito = JSON.parse(productosEnCarritoLS);
+    actualizarNumerito();
+} else {
+    productosEnCarrito = [];
+}
 
 function agregarAlCarrito(e) {
+    Toastify({
+        text: "Producto agregado",
+        duration: 3000,
+        close: true,
+        gravity: "top",
+        position: "right",
+        stopOnFocus: true,
+        style: {
+          background: "linear-gradient(to right, #3366a8, #5c76e9)",
+          borderRadius: "2rem",
+          textTransform: "uppercase",
+          fontSize: ".75rem"
+        },
+        offset: {
+            x: '1.5rem',
+            y: '1.5rem'
+          },
+        onClick: function(){} 
+      }).showToast();
 
     const idBoton = e.currentTarget.id;
-    const productoAgregado = productos.find(producto => producto.id === idBoton);
+    const productoAgregado = productos.find(producto => producto.id == idBoton);
 
-    if(productosEnCarrito.some(producto => producto.id === idBoton)){
-        productosEnCarrito.findIndex(producto => producto.id === idBoton);
+    if(productosEnCarrito.some(producto => producto.id == idBoton)) {
+        const index = productosEnCarrito.findIndex(producto => producto.id == idBoton);
         productosEnCarrito[index].cantidad++;
-    }
-    else{
-        productoAgregado.count = 1;
+    } else {
+        productoAgregado.cantidad = 1;
         productosEnCarrito.push(productoAgregado);
-    }   
-    actulizarNumerito();
+    }
+
+    actualizarNumerito();
+
     localStorage.setItem("productos-en-carrito", JSON.stringify(productosEnCarrito));
 }
 
-function actulizarNumerito() {
-    let numerito = productosEnCarrito.reduce((acc, producto) => acc + producto.cantidad, 0);
-    numerito,innerText = nuuevoNumerito;
-} 
+function actualizarNumerito() {
+    let nuevoNumerito = productosEnCarrito.reduce((acc, producto) => acc + producto.cantidad, 0);
+    numerito.innerText = nuevoNumerito;
+}
