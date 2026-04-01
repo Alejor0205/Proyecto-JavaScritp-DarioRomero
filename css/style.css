@@ -512,3 +512,28 @@ main {
         grid-template-columns: 1fr;
     }
 }
+
+
+ /*nuevo*/
+
+
+ .botonesProductos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+ }
+
+ .producto-favorito {
+    border: 2px solid var(--clr-white);
+    background-color: var(--clr-white);
+    color: var(--clr-main);
+    padding: 0.6rem 1rem;
+    text-transform: uppercase;
+    border-radius: 2rem;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    align-self: flex-start;
+}
